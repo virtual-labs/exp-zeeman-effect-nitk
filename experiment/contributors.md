@@ -18,6 +18,6 @@
 | SNo. |      Name       | Institute |
 | :--: | :-------------: | :-------: |
 |  1   | Sibeesh Padiyoor      |   NITK    |
-|  2  | Vismaya M Kumar               |   NITK    |
+|  2   | Vismaya M Kumar               |   NITK    |
 |  3   | Akshaya               |   NITK    |
 |  4   | Anusha B Salian       |   NITK    |
